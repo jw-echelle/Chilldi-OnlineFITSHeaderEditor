@@ -1,0 +1,6 @@
+.*/
+.*
+*.ini
+*.code-workspace
+!.gitignore
+__pycache__
